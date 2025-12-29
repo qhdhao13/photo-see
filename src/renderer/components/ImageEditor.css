@@ -1,0 +1,41 @@
+.image-editor-modal .ant-modal-body {
+  padding: 0;
+}
+
+.image-editor {
+  display: flex;
+  flex-direction: column;
+  height: 80vh;
+}
+
+.image-editor-toolbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 16px;
+  border-bottom: 1px solid #e0e0e0;
+}
+
+.image-editor-content {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 16px;
+  overflow: auto;
+  background: #f5f5f5;
+}
+
+/* macOS暗色模式支持 */
+@media (prefers-color-scheme: dark) {
+  .image-editor-toolbar {
+    border-bottom-color: #404040;
+  }
+
+  .image-editor-content {
+    background: #1e1e1e;
+  }
+}
+
+
+

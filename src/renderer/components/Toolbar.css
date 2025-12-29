@@ -1,0 +1,19 @@
+.toolbar {
+  height: 48px;
+  padding: 0 16px;
+  display: flex;
+  align-items: center;
+  background: #fafafa;
+  border-bottom: 1px solid #e0e0e0;
+}
+
+/* macOS暗色模式支持 */
+@media (prefers-color-scheme: dark) {
+  .toolbar {
+    background: #2d2d2d;
+    border-bottom-color: #404040;
+  }
+}
+
+
+

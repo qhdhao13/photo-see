@@ -1,0 +1,92 @@
+.image-gallery-loading,
+.image-gallery-empty {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100%;
+  color: #999;
+}
+
+.image-gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 16px;
+  padding: 16px;
+}
+
+.image-card {
+  cursor: pointer;
+  transition: all 0.3s;
+}
+
+.image-card.selected {
+  border-color: #1890ff;
+  box-shadow: 0 0 0 2px rgba(24, 144, 255, 0.2);
+}
+
+.image-card-cover {
+  position: relative;
+}
+
+.image-checkbox {
+  position: absolute;
+  top: 8px;
+  left: 8px;
+  z-index: 10;
+  background: rgba(255, 255, 255, 0.8);
+  padding: 4px;
+  border-radius: 4px;
+}
+
+.image-menu-button {
+  position: absolute;
+  top: 8px;
+  right: 8px;
+  z-index: 10;
+  background: rgba(255, 255, 255, 0.8);
+  border: none;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.image-gallery-list {
+  padding: 0;
+}
+
+.image-list-item {
+  cursor: pointer;
+  padding: 12px 16px;
+  border-bottom: 1px solid #f0f0f0;
+  transition: background-color 0.3s;
+}
+
+.image-list-item:hover {
+  background-color: #f5f5f5;
+}
+
+.image-list-item.selected {
+  background-color: #e6f7ff;
+}
+
+.image-list-info {
+  flex: 1;
+  margin-left: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+/* macOS暗色模式支持 */
+@media (prefers-color-scheme: dark) {
+  .image-list-item {
+    border-bottom-color: #404040;
+  }
+
+  .image-list-item:hover {
+    background-color: #3a3a3a;
+  }
+
+  .image-list-item.selected {
+    background-color: #1a3a4a;
+  }
+}
+

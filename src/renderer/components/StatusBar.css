@@ -1,0 +1,22 @@
+.status-bar {
+  height: 24px;
+  padding: 0 16px;
+  display: flex;
+  align-items: center;
+  background: #fafafa;
+  border-top: 1px solid #e0e0e0;
+  font-size: 12px;
+  color: #666;
+}
+
+/* macOS暗色模式支持 */
+@media (prefers-color-scheme: dark) {
+  .status-bar {
+    background: #2d2d2d;
+    border-top-color: #404040;
+    color: #999;
+  }
+}
+
+
+
